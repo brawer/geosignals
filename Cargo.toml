@@ -21,7 +21,7 @@ memmap2 = "0.9.12"
 osmpbf = "0.3.8"
 parquet = { version = "60.2.0", default-features = false, features = ["snap"] }
 ring = "0.17.14"
-serde_json = { version = "1.0.154", features = ["preserve_order"] }
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
 tar = { version = "0.4.46", default-features = false }
 tempfile = "3.27.0"
 ureq = { version = "3.4.2", default-features = false, features = ["rustls"] }
