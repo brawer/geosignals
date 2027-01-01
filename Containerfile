@@ -20,7 +20,7 @@
 # image already ships gcc and musl-dev for the C parts of zstd and ring.
 # Building natively for the target platform keeps multi-arch builds
 # (podman build --platform linux/amd64,linux/arm64) free of cross-compilers.
-FROM docker.io/library/rust:1.99-alpine@sha256:44819b27be4c97b0e4d7203bd2e02c4820f97700211b6a37fb4c246a2de59383 AS build
+FROM docker.io/library/rust:1.100-alpine@sha256:1906bb6dd3d6de828a5b0707f06fb35c1f1de4e79c3bceb0193df54e7caa6d32 AS build
 
 # cargo-auditable embeds the exact dependency list into the binary, so
 # SBOM generators (syft) and vulnerability scanners (Trivy, Grype) can
